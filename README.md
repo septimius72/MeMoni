@@ -11,9 +11,9 @@
 
 ## Overview
 
-**MeMoni** is an upscale, privacy-first web application designed for intentional cash-flow allocation, real-time balance tracking, and long-term financial independence forecasting. 
+**MeMoni** is an upscale, privacy first web application designed for intentional cash flow allocation, real-time balance tracking, and long term financial independence forecasting. 
 
-Unlike conventional budgeting apps that mandate third-party bank credential syncing (e.g., Plaid, MX), MeMoni returns full control and privacy to the user. All financial computation and storage occur directly inside the client browser.
+Unlike conventional budgeting apps that mandate third party bank credential syncing (e.g., Plaid, MX), MeMoni returns full control and privacy to the user. All financial computation and storage occur directly inside the client browser.
 
 ---
 
@@ -33,8 +33,8 @@ Unlike conventional budgeting apps that mandate third-party bank credential sync
 - **Principal Reduction**: Link monthly **Debt** line items directly to Liabilities to automatically track amortization and balance dissolution.
 
 ### 3. Continuous Multi-Month Rollover
-- Navigate across months and years with auto-inheriting templates.
-- Avoid repetitive month-to-month data entry—future months automatically populate with your active baseline.
+- Navigate across months and years with auto inheriting templates.
+- Avoid repetitive month-to-month data entry future months automatically populate with your active baseline.
 
 ### 4. 12-Month Annual Overview (Chart.js)
 - **Stacked Cash Allocation Flow**: Visualizes allocation splits across the entire calendar year.
@@ -75,7 +75,7 @@ Typography is typeset in **Outfit** (display headings) and **Plus Jakarta Sans**
 ## 🚀 Quick Start
 
 ### Option A: Open Directly in Any Browser
-Because MeMoni is built as a self-contained single-page application, no build tools, Node runtime, or package managers are required.
+Because MeMoni is built as a self contained single page application, no build tools, Node runtime, or package managers are required.
 
 1. Clone or download this repository:
    ```bash
